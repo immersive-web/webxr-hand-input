@@ -453,7 +453,7 @@ When this method is invoked on an {{XRFrame}} |frame|, the user agent MUST run t
     1. If |pose| is <code>null</code>, perform the following steps:
       1. Set <code>16</code> consecutive elements of the |transforms| array starting at |offset| to <code>NaN</code>.
       1. Set |allValid| to <code>false</code>.
-    1. If |pose| is not <code>null</code>, copy all elements from |pose|'s {{XRRigidTransform/matrix}} member to the |transforms| array starting at |offset|.
+    1. If |pose| is not <code>null</code>, copy all elements from the {{XRRigidTransform/matrix}} of |pose|'s {{XRPose/transform}} to the |transforms| array starting at |offset|.
     1. Increase |offset| by <code>16</code>.
   1. Return |allValid|.
 
